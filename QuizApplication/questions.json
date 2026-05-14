@@ -1,0 +1,27 @@
+[
+  {
+    "text": "What is the capital of France?",
+    "choices": ["Berlin", "London", "Paris", "Madrid"],
+    "answer": 2
+  },
+  {
+    "text": "Which planet is known as the Red Planet?",
+    "choices": ["Earth", "Mars", "Jupiter", "Venus"],
+    "answer": 1
+  },
+  {
+    "text": "What is the largest ocean on Earth?",
+    "choices": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "answer": 3
+  },
+  {
+    "text": "Which data type stores text in Python?",
+    "choices": ["int", "list", "str", "bool"],
+    "answer": 2
+  },
+  {
+    "text": "What is 7 + 8?",
+    "choices": ["13", "15", "14", "16"],
+    "answer": 0
+  }
+]
